@@ -1,0 +1,26 @@
+{
+  "name": "kailash-daily-planner",
+  "version": "1.0.0",
+  "description": "Kailash's Daily Planner — Mac desktop app",
+  "main": "main.js",
+  "scripts": {
+    "start": "electron .",
+    "dist": "electron-builder --mac dmg"
+  },
+  "devDependencies": {
+    "electron": "^33.0.0",
+    "electron-builder": "^25.0.0"
+  },
+  "build": {
+    "appId": "com.kailash.dailyplanner",
+    "productName": "Kailash Daily Planner",
+    "files": ["main.js", "app/**/*"],
+    "mac": {
+      "category": "public.app-category.productivity",
+      "target": ["dmg"]
+    },
+    "dmg": {
+      "title": "Kailash's Daily Planner"
+    }
+  }
+}
