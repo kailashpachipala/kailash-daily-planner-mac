@@ -315,6 +315,7 @@ dialog .row{display:flex;gap:10px;flex-wrap:wrap}
     <button class="btn ghost sm" type="button" data-act="widget-open">Open widget view</button>
     <button class="btn ghost sm" type="button" data-act="export">Save a backup file</button>
     <button class="btn ghost sm" type="button" data-act="import">Restore from backup</button>
+    <button class="btn ghost sm" type="button" data-act="chg-name">Change name</button>
     <input type="file" id="import-file" accept="application/json,.json" hidden>
   </div>
 
@@ -743,11 +744,11 @@ function taskRow(t,showDate){
 function renderHeader(){
   const n=new Date(),h=n.getHours();
   const g=h<12?"Good morning":h<17?"Good afternoon":"Good evening";
-  $("#greeting").textContent=g+", Kailash";
+  $("#greeting").textContent=g+", "+userName();
   $("#date-line").textContent=n.toLocaleDateString("en-IN",{weekday:"long",day:"numeric",month:"long",year:"numeric"});
   const p=calc.progress(),a=calc.todayTasks(),d=a.filter(t=>t.completed).length;
   $("#ring-card").innerHTML=ring(p,76)+`<div><b>Today's progress</b><span>${a.length?`${d} of ${a.length} tasks done`:"Add a task to begin"}</span></div>`;
-  $("#wg-greet").textContent=g+", Kailash";
+  $("#wg-greet").textContent=g+", "+userName();
   $("#wg-ring").innerHTML=ring(p,92);
   const nx=calc.upcoming()[0];
   $("#wg-rem").textContent=nx?nx.title:"No upcoming reminders";
@@ -1014,7 +1015,8 @@ const A={
   "widget-open":()=>setWidget(true),"widget-close":()=>setWidget(false),
   "dlg-close":()=>$("#dlg").close(),
   export:()=>{const b=new Blob([JSON.stringify(db,null,2)],{type:"application/json"}),u=URL.createObjectURL(b),a=document.createElement("a");a.href=u;a.download="kailash-planner-backup.json";document.body.appendChild(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(u),1500);toast("Backup file saved")},
-  import:()=>$("#import-file").click()
+  import:()=>$("#import-file").click(),
+  "chg-name":()=>askName()
 };
 document.addEventListener("click",e=>{const b=e.target.closest("[data-act]");if(!b||b.dataset.act==="goal-prog")return;const d=b.dataset;A[d.act]&&A[d.act](d.id,d.v,d.date)});
 document.addEventListener("input",e=>{const r=e.target;if(r.dataset&&r.dataset.act==="goal-prog"){
@@ -1086,9 +1088,15 @@ function showTab(name){
 $$("[data-tab]").forEach(b=>b.addEventListener("click",()=>showTab(b.dataset.tab)));
 function setWidget(on){$("#widget").hidden=!on;$("#app").hidden=on;history.replaceState(null,"",on?"#widget":location.pathname+location.search);window.scrollTo({top:0});if(on)renderHeader()}
 
+const NAME_KEY="kailash-planner-name";
+function userName(){try{return localStorage.getItem(NAME_KEY)||"Kailash"}catch(e){return"Kailash"}}
+function applyName(){document.title=userName()+"'s Daily Planner"}
+function askName(){openDlg("What's your name?",[{k:"name",l:"Your name",t:"text"}],{name:userName()},o=>{const n=(o.name||"").trim();if(!n)return"Please type your name.";try{localStorage.setItem(NAME_KEY,n)}catch(e){}applyName();toast("Name updated")})}
+
 /* ---------- init ---------- */
 $$("[data-shape]").forEach(el=>{el.innerHTML=shape(el.dataset.shape,el.dataset.fill)});
-setDefaults();renderAll();
+setDefaults();applyName();renderAll();
+if(!localStorage.getItem(NAME_KEY))askName();
 if(location.hash==="#widget")setWidget(true);
 setInterval(()=>{renderHeader();renderHighlights()},60000);
 </script>
