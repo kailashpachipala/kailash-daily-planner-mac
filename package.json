@@ -17,7 +17,8 @@
     "files": ["main.js", "app/**/*"],
     "mac": {
       "category": "public.app-category.productivity",
-      "target": ["dmg"]
+      "target": ["dmg"],
+      "identity": "-"
     },
     "dmg": {
       "title": "Kailash's Daily Planner"
