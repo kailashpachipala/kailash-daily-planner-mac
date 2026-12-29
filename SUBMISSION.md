@@ -9,7 +9,7 @@ Deadline: **12:00 AM IST, 30 Dec 2026**. Submit well before midnight and save a 
 **Track:** Open Initiative
 
 **Problem statement:**  
-Planning apps create friction when users must type and organise in English. Telugu speakers often delay tasks because capturing the plan itself feels like work. This project lets a user speak one task or intention in Telugu, save it instantly into today’s planner, and hear a Telugu voice reply that pushes them to start.
+My Daily Planner helps organise the day — tasks, habits, calendar, projects, money and notes in one place. The problem: adding a task usually means typing in English, so small plans are forgotten before they are saved. For Telugu speakers, speaking is faster and more natural. This project adds a Telugu voice layer so one spoken sentence becomes one saved task for today, with a Telugu voice reply confirming the plan.
 
 **Solution / description:**  
 Daily Planner — Sarvam Telugu Voice Coach combines a working daily planner (tasks, habits, reminders, intention, notes, calendar, projects, money and insights) with a Sarvam voice layer. The user records Telugu speech in the browser; Sarvam Saaras (`saaras:v3`, `te-IN`) transcribes it; Sarvam-105B (`sarvam-105b`, `POST /v2/chat/completions`) turns the transcript into one clear task for today plus a short encouraging Telugu reply; the planned task can be saved into today’s plan; Sarvam Bulbul (`bulbul:v3`, `te-IN`, speaker `shubh`) speaks the Telugu reply. The design is intentionally simple: one spoken sentence becomes one visible action for today.
