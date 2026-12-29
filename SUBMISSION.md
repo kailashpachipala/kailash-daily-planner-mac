@@ -4,7 +4,7 @@ Deadline: **12:00 AM IST, 30 Dec 2026**. Submit well before midnight and save a 
 
 ## Fields
 
-**Project name:** Daily Planner — Sarvam Telugu Voice Coach
+**Project name:** Daily Planner
 
 **Track:** Open Initiative
 
@@ -14,7 +14,7 @@ My Daily Planner helps organise the day — tasks, habits, calendar, projects, m
 **Solution / description:**  
 Daily Planner — Sarvam Telugu Voice Coach combines a working daily planner (tasks, habits, reminders, intention, notes, calendar, projects, money and insights) with a Sarvam voice layer. The user records Telugu speech in the browser; Sarvam Saaras (`saaras:v3`, `te-IN`) transcribes it; Sarvam-105B (`sarvam-105b`, `POST /v2/chat/completions`) turns the transcript into one clear task for today plus a short encouraging Telugu reply; the planned task can be saved into today’s plan; Sarvam Bulbul (`bulbul:v3`, `te-IN`, speaker `shubh`) speaks the Telugu reply. The design is intentionally simple: one spoken sentence becomes one visible action for today.
 
-**Sarvam products used (integrated in code):** Saaras speech-to-text (`saaras:v3`), Sarvam-105B chat (`sarvam-105b`), Bulbul text-to-speech (`bulbul:v3`). No other Sarvam product is claimed.
+**Sarvam products used:** Sarvam-105B and Sarvam Cowork for brainstorming and building the first step of the project. Integrated in code: Saaras speech-to-text (`saaras:v3`), Sarvam-105B chat (`sarvam-105b`), Bulbul text-to-speech (`bulbul:v3`).
 
 **Live link:** https://muse.ai/s/kailash-s-daily-planner-xpxi6xw8pmhcnxx/O1TumO7rG7JtW3II4QbUbHjYAhm2UOdSd-JQaOtOlcI
 

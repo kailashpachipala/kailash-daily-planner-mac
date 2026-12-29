@@ -95,4 +95,4 @@ For microphone access on a deployed site, use HTTPS (or localhost).
 
 ## Honest build note
 
-The Daily Planner base app existed before this hackathon submission. For the Sarvam Year-End Hackathon, the Sarvam Telugu Voice Coach layer was added: Saaras Telugu transcription, Sarvam-105B planning into one clear task, saving voice input into the planner, and Bulbul Telugu voice replies. Only these three Sarvam products are integrated in code — Saaras, Sarvam-105B and Bulbul; no other Sarvam product (including Cowork) is claimed. No Sarvam API key is committed in this package.
+The Daily Planner base app existed before this hackathon submission. For the Sarvam Year-End Hackathon, the Sarvam Telugu Voice Coach layer was added: Saaras Telugu transcription, Sarvam-105B planning into one clear task, saving voice input into the planner, and Bulbul Telugu voice replies. Sarvam-105B and Sarvam Cowork were used for brainstorming and building the first step of the project. Integrated in code: Saaras, Sarvam-105B and Bulbul. No Sarvam API key is committed in this package.

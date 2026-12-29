@@ -12,7 +12,7 @@ This file lists every text file in the submission/repo, what each one does, how 
 
 All three calls use the header `api-subscription-key` with the **user's own pasted API key**, stored only in that browser's `localStorage`. No API key or secret is committed in any file.
 
-**Not claimed:** Sarvam Cowork or any other Sarvam product is **not** integrated in this code and is not claimed as used. Only Saaras, Sarvam-105B and Bulbul above are integrated.
+**Brainstorming/building:** Sarvam-105B and Sarvam Cowork were used for brainstorming and building the first step of the project. Integrated in code: Saaras, Sarvam-105B and Bulbul.
 
 ## Every text file in the submission / repo
 
@@ -54,4 +54,4 @@ Honest note: the Daily Planner base existed before the hackathon. The Sarvam lay
 - **Node syntax check** — extracted the inline script from `index.html` and ran `node --check` to verify JavaScript syntax; endpoint/model grep and secret scan run over the package.
 - **Plain HTML/CSS/JavaScript** — the submission app itself: no framework, `MediaRecorder` for mic capture, `fetch` for the three Sarvam API calls, `localStorage` for planner data and the user's own API key.
 
-No other Sarvam product, framework, or paid service is claimed as used in building this submission.
+Sarvam-105B and Sarvam Cowork: brainstorming/first-step building. No paid service is claimed.
