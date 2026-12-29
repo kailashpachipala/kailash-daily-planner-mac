@@ -6,7 +6,7 @@ Deadline: **12:00 AM IST, 30 Dec 2026**. Submit well before midnight and save a 
 
 **Project name:** Daily Planner — Sarvam Telugu Voice Coach
 
-**Track:** Stop Procrastinating
+**Track:** Open Initiative
 
 **Problem statement:**  
 Planning apps create friction when users must type and organise in English. Telugu speakers often delay tasks because capturing the plan itself feels like work. This project lets a user speak one task or intention in Telugu, save it instantly into today’s planner, and hear a Telugu voice reply that pushes them to start.

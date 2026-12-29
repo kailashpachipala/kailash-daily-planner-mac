@@ -1,6 +1,6 @@
 # Build notes — Daily Planner · Sarvam Telugu Voice Coach
 
-Sarvam Year-End Hackathon · Track: **Stop Procrastinating** · Deadline: 12:00 AM IST, 30 Dec 2026
+Sarvam Year-End Hackathon · Track: **Open Initiative** · Deadline: 12:00 AM IST, 30 Dec 2026
 
 This file lists every text file in the submission/repo, what each one does, how the project was built, and the skills/tools actually used. Nothing is claimed here that is not in the code or the build history.
 

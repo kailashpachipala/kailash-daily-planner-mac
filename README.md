@@ -1,6 +1,6 @@
 # Daily Planner — Sarvam Telugu Voice Coach
 
-**Sarvam Year-End Hackathon track:** Stop Procrastinating  
+**Sarvam Year-End Hackathon track:** Open Initiative  
 **Live planner:** https://muse.ai/s/kailash-s-daily-planner-xpxi6xw8pmhcnxx/O1TumO7rG7JtW3II4QbUbHjYAhm2UOdSd-JQaOtOlcI  
 **Submission code:** `index.html` in this repository/package
 

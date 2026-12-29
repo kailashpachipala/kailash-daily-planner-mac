@@ -2,7 +2,7 @@ https://muse.ai/s/kailash-s-daily-planner-xpxi6xw8pmhcnxx/O1TumO7rG7JtW3II4QbUbH
 
 Building for the Sarvam Year-End Hackathon 🚀
 
-I’m submitting my Daily Planner with a new Sarvam Telugu Voice Coach layer for the **Stop Procrastinating** track.
+I’m submitting my Daily Planner with a new Sarvam Telugu Voice Coach layer for the **Open Initiative** track.
 
 The idea is simple: speak one task or intention in Telugu, Sarvam Saaras transcribes it, Sarvam-105B turns it into one clear task for today, the planner saves it, and Sarvam Bulbul replies in Telugu voice.
 
