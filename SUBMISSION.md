@@ -12,15 +12,15 @@ Deadline: **12:00 AM IST, 30 Dec 2026**. Submit well before midnight and save a 
 Planning apps create friction when users must type and organise in English. Telugu speakers often delay tasks because capturing the plan itself feels like work. This project lets a user speak one task or intention in Telugu, save it instantly into today’s planner, and hear a Telugu voice reply that pushes them to start.
 
 **Solution / description:**  
-Daily Planner — Sarvam Telugu Voice Coach combines a working daily planner (tasks, habits, reminders, intention, notes, calendar, projects, money and insights) with a Sarvam voice layer. The user records Telugu speech in the browser; Sarvam Saaras (`saaras:v3`, `te-IN`) transcribes it; the transcript can be saved as today’s task or intention; Sarvam Bulbul (`bulbul:v3`, `te-IN`, speaker `shubh`) speaks an encouraging Telugu reply. The design is intentionally simple: one spoken sentence becomes one visible action for today.
+Daily Planner — Sarvam Telugu Voice Coach combines a working daily planner (tasks, habits, reminders, intention, notes, calendar, projects, money and insights) with a Sarvam voice layer. The user records Telugu speech in the browser; Sarvam Saaras (`saaras:v3`, `te-IN`) transcribes it; Sarvam-105B (`sarvam-105b`, `POST /v2/chat/completions`) turns the transcript into one clear task for today plus a short encouraging Telugu reply; the planned task can be saved into today’s plan; Sarvam Bulbul (`bulbul:v3`, `te-IN`, speaker `shubh`) speaks the Telugu reply. The design is intentionally simple: one spoken sentence becomes one visible action for today.
 
-**Sarvam products used:** Saaras speech-to-text, Bulbul text-to-speech
+**Sarvam products used (integrated in code):** Saaras speech-to-text (`saaras:v3`), Sarvam-105B chat (`sarvam-105b`), Bulbul text-to-speech (`bulbul:v3`). No other Sarvam product is claimed.
 
 **Live link:** https://muse.ai/s/kailash-s-daily-planner-xpxi6xw8pmhcnxx/O1TumO7rG7JtW3II4QbUbHjYAhm2UOdSd-JQaOtOlcI
 
 **Live-demo check before submitting:** Use a deployed URL for this package’s `index.html` if the Muse planner link does not show the “Sarvam AI • Telugu Voice Coach” panel. Judges must be able to see the Sarvam panel in the live demo and in the public code.
 
-**GitHub repo:** `<paste public GitHub repo URL after pushing this package>`
+**GitHub repo:** https://github.com/kailashpachipala/kailash-daily-planner-mac (must be public before submitting; submission files: `index.html`, `README.md`, `SUBMISSION.md`, `LINKEDIN_POST.md`, `BUILD_NOTES.md`)
 
 **Demo video:** `<paste 60–90 second demo video URL>`
 
@@ -33,9 +33,10 @@ Daily Planner — Sarvam Telugu Voice Coach combines a working daily planner (ta
 1. Open the planner and show the Sarvam Telugu Voice Coach panel.
 2. Say in Telugu: “ఈరోజు నేను ఒక గంట చదవాలి” (Today I should study for one hour).
 3. Show the Saaras transcript.
-4. Tap **Add transcript as today’s task** and show it in Today’s plan.
-5. Tap **Hear Bulbul reply** and play the Telugu response.
-6. End with: “One Telugu sentence becomes today’s first action.”
+4. Tap **Plan with Sarvam-105B** and show the one clear planned task + Telugu reply.
+5. Tap **Add 105B task to today** and show it in Today’s plan.
+6. Tap **Hear Bulbul reply** and play the Telugu response.
+7. End with: “One Telugu sentence becomes today’s first action.”
 
 ## Final checklist
 
@@ -44,6 +45,7 @@ Daily Planner — Sarvam Telugu Voice Coach combines a working daily planner (ta
 - [ ] No API key or secret in repo
 - [ ] Live demo opens and shows Sarvam panel
 - [ ] Mic works on HTTPS/localhost; Saaras transcript tested with own key
+- [ ] Sarvam-105B plan returns TASK + REPLY lines
 - [ ] Bulbul reply plays
 - [ ] Demo video link works without login
 - [ ] Leaderboard update sent (points only; not final submission)
@@ -54,4 +56,4 @@ Daily Planner — Sarvam Telugu Voice Coach combines a working daily planner (ta
 
 ## Honest note for judges
 
-The Daily Planner base app existed before the hackathon. The Sarvam Telugu Voice Coach layer — Saaras transcription, voice-to-task/intention saving, and Bulbul Telugu replies — was added for this Sarvam submission.
+The Daily Planner base app existed before the hackathon. The Sarvam Telugu Voice Coach layer — Saaras transcription, Sarvam-105B planning, voice-to-task/intention saving, and Bulbul Telugu replies — was added for this Sarvam submission.
